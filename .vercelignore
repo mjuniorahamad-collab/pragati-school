@@ -1,0 +1,17 @@
+# Deploy only the website source and its public assets.
+node_modules/
+dist/
+qa/
+scripts/
+deployment/
+.git/
+.env
+.env.*
+*.zip
+LIVE-PREVIEW.md
+QA-REPORT.md
+README.md
+PHOTO-CREDITS.md
+THIRD-PARTY-NOTICES.md
+*.log
+.DS_Store

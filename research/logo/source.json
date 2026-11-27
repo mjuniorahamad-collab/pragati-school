@@ -1,0 +1,36 @@
+{
+  "source_page": "https://www.facebook.com/pragatiseniorsecondaryschool/",
+  "source_page_title": "Pragati Senior Secondary School Kandhla | Kandhla ",
+  "source_metadata_file": "/home/user/school-photo-research/research/diverse-search/facebook-public-page.html",
+  "source_image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/234645461_858333704797730_3303762257654387337_n.jpg?stp=dst-jpg_tt6&cstp=mx373x370&ctp=s373x370&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=2mp3RKQaveoQ7kNvwGnQewb&_nc_oc=AdqGDSbiSB5BaVoETR53N-2-_5YwEpYxZ_FZq-pYrFAT8XP_HcQlXEDG4tlMS5wRkp4&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=c5ydo1L9piM_gnKWuhCRkg&_nc_ss=7f389&oh=00_AQT1lLl3tBs6gklffa7L3i5z-oCvr5ftH8LHklHW5zXZpA&oe=6B0E675D",
+  "downloaded_bytes": 24607,
+  "downloaded_dimensions": [
+    373,
+    370
+  ],
+  "sha256": "8b3730c3c5ee1c8455ca58390ca5d0e6a87085609e8de022fa68556c0ed56a78",
+  "permission_basis": "User identified this logo in their Google Images screenshot and explicitly requested extraction and implementation; prior school-photo publication permission also recorded.",
+  "processing": {
+    "canvas": [
+      400,
+      400
+    ],
+    "original_pixels_preserved": true,
+    "white_padding_only": true,
+    "ai_redraw": false,
+    "artwork_text_modified": false,
+    "logo_upscaled": false,
+    "webp_sizes": [
+      96,
+      192,
+      400
+    ],
+    "small_icons_use": "Entire authentic logo, resized with Lanczos"
+  },
+  "outputs": {
+    "pragati-school-logo-96.webp": "64226caebaf922b513ba4cbd3422fd858e90405ffc93826b0920ecd605428282",
+    "pragati-school-logo-400.png": "adbb26ae57ab947cae7202255982f2327e0f811c36f832ede4d170faf49d86c2",
+    "pragati-school-logo-400.webp": "96cf52013b552e0d628cb8fa417df1e6e40f68b5868df261481199e825b1fabc",
+    "pragati-school-logo-192.webp": "45e07161a1c34a4590f86c55b8ed22740e70104a2453eb54797b92343b7d9d15"
+  }
+}

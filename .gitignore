@@ -1,0 +1,49 @@
+# Dependencies and generated builds
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.vite/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.vercel/
+.netrc
+.git-credentials
+**/hosts.yml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python and browser-test output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+playwright-report/
+test-results/
+qa/*.png
+qa/*.jpg
+qa/*.jpeg
+qa/*.webp
+qa/*-output.txt
+
+# Historical releases, transfer packages and workspace-only research
+deployment/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.bin
+
+# Local/editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,4 @@
+# Optional browser/asset QA only; not needed to run or build the website.
+playwright==1.65.2
+Pillow==13.0.0
+requests==2.33.0

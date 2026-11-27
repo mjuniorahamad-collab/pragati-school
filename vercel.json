@@ -1,0 +1,22 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "routes": [
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "^/$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/(?:our-school|learning|admissions|gallery|updates|contact|privacy|updates/diwali-creativity-and-celebration|updates/science-exhibition-student-ideas|updates/a-new-chapter-in-sports|updates/gandhi-jayanti-creative-learning)/?$",
+      "dest": "/index.html"
+    },
+    {
+      "src": "^/(.*)$",
+      "dest": "/index.html",
+      "status": 404
+    }
+  ]
+}

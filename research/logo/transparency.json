@@ -1,0 +1,43 @@
+{
+  "source": "public/assets/pragati-school-logo-400.png",
+  "source_sha256": "adbb26ae57ab947cae7202255982f2327e0f811c36f832ede4d170faf49d86c2",
+  "source_dimensions": [
+    400,
+    400
+  ],
+  "method": "Remove outside white matte; retain source RGB in the complete central crest and all strong outer lettering; unmatte soft outside edges only.",
+  "original_assets_modified": false,
+  "ai_generated_or_redrawn": false,
+  "core_artwork_recoloured": false,
+  "protected_crest_pixels": 51243,
+  "protected_mask": "research/logo/protected-crest-mask.png",
+  "protected_mask_bbox": [
+    68,
+    79,
+    337,
+    310
+  ],
+  "protected_crest_exact_rgb_and_opacity": true,
+  "strong_outer_lettering_exact_rgb_and_opacity": true,
+  "maximum_rgb_error_when_recomposited_on_white": 2,
+  "transparent_pixels": 68496,
+  "outputs": {
+    "public/assets/pragati-school-logo-transparent-400.png": {
+      "bytes": 234179,
+      "sha256": "94e21a88cb66fef9e42d6291dc4b765ee30694d477a45476434e21bc5c4428dc"
+    },
+    "public/assets/pragati-school-logo-transparent-96.webp": {
+      "bytes": 19164,
+      "sha256": "28d443660d25d175acd873ac5ca4d5a924a88048536e7503f5b9c89643a409e2"
+    },
+    "public/assets/pragati-school-logo-transparent-192.webp": {
+      "bytes": 61252,
+      "sha256": "bac02d642bb50eaf72a700e2e371d303e422174aeb7c48331794bbac6924a104"
+    },
+    "public/assets/pragati-school-logo-transparent-400.webp": {
+      "bytes": 175956,
+      "sha256": "0b3da2b450731fddac9fdf95d0283375b51f708081b4dcc3daf87b924898372b"
+    }
+  },
+  "usage": "Transparent assets: header/mobile menu only. Original white-backed assets: footer, school-identity section and browser/touch icons."
+}

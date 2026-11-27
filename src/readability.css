@@ -1,0 +1,207 @@
+/* Readability refinements: generous body copy and touch targets on small screens. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.contact-save > button,
+.contact-save > a,
+.visit-phone {
+  min-height: 28px;
+}
+.custom-checkbox {
+  pointer-events: none;
+}
+.photo-dialog:focus-visible,
+.navigation-dialog:focus-visible {
+  outline: none;
+}
+@media (max-width: 700px) {
+  .hero-copy > p,
+  .welcome-copy > p:not(.eyebrow):not(.lead-paragraph),
+  .section-heading-aside > p,
+  .section-heading-text,
+  .life-copy > p:not(.eyebrow),
+  .story-card > p,
+  .updates-grid .story-card > p,
+  .visit-copy > p,
+  .hero-description,
+  .page-hero-compact .hero-description,
+  .two-column-copy > p,
+  .value-card > p,
+  .campus-grid > div > p:not(.eyebrow),
+  .learning-feature-copy > p:not(.eyebrow):not(.lead-paragraph),
+  .step-card > p,
+  .enquiry-grid > div > p:not(.eyebrow),
+  .faq-intro > p:not(.eyebrow),
+  .faq-answer > p,
+  .contact-guidance,
+  .contact-extra-grid > div > p:not(.eyebrow),
+  .noticeboard-grid > div > p:not(.eyebrow),
+  .article-header p,
+  .article-prose > p,
+  .legal-content p {
+    font-size: 14px;
+  }
+  .article-prose > p:first-child {
+    font-size: 27px;
+  }
+  .faq-item > summary {
+    font-size: 13px;
+  }
+  .checklist-item {
+    font-size: 12px;
+  }
+  .visit-card address,
+  .hours-block > div {
+    font-size: 13px;
+  }
+  .hours-block small {
+    font-size: 10px;
+  }
+  .gallery-filters > button {
+    font-size: 10px;
+    min-height: 36px;
+    padding: 8px 12px;
+  }
+  .contact-reasons button {
+    font-size: 11px;
+    min-height: 36px;
+    padding: 8px 10px;
+  }
+  .gallery-search input {
+    font-size: 12px;
+    min-height: 23px;
+  }
+  .contact-save > button,
+  .contact-save > a {
+    font-size: 11px;
+    min-height: 30px;
+  }
+  .contact-disclaimer {
+    font-size: 10px;
+  }
+  .hero-buttons > .button,
+  .life-copy > .button,
+  .campus-grid .button,
+  .page-hero-actions > .button,
+  .visit-copy > .button {
+    font-size: 12px;
+  }
+  .hero-enquiry {
+    font-size: 11px;
+  }
+  .page-hero-actions > span,
+  .page-hero-figure > figcaption,
+  .gallery-note,
+  .learning-footnote,
+  .article-lead-photo > figcaption,
+  .article-source-note > p {
+    font-size: 10px;
+  }
+  .welcome-points > span {
+    font-size: 12px;
+  }
+  .story-meta,
+  .article-meta {
+    font-size: 10px;
+  }
+  .footer-column > a,
+  .footer-column > p,
+  .footer-about > p {
+    font-size: 12px;
+  }
+  .visit-phone,
+  .notice-strip > a {
+    font-size: 11px;
+  }
+  .notice-strip strong {
+    font-size: 12px;
+  }
+  .notice-strip > div > span {
+    font-size: 11px;
+  }
+  .noticeboard-panel a p,
+  .curriculum-note p:not(.eyebrow) {
+    font-size: 12px;
+  }
+  .noticeboard-panel .noticeboard-note {
+    font-size: 10px !important;
+  }
+  .enquiry-checklist > p {
+    font-size: 10px !important;
+  }
+  .topbar {
+    font-size: 9px;
+  }
+  .hero-copy .eyebrow,
+  .page-hero .eyebrow,
+  .section-heading .eyebrow,
+  .welcome-copy .eyebrow,
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+  .breadcrumbs {
+    font-size: 10px;
+  }
+  .learning-jumpbar a {
+    font-size: 10px;
+  }
+  .lightbox-caption > a {
+    min-height: 28px;
+    font-size: 11px;
+  }
+  .lightbox-hint {
+    font-size: 8px;
+  }
+}
+@media (max-width: 480px) {
+  .hero-buttons {
+    column-gap: 19px;
+  }
+  .hero-buttons > .button {
+    font-size: 11px;
+    padding-inline: 16px;
+    gap: 13px;
+  }
+  .hero-enquiry {
+    font-size: 10px;
+    gap: 5px;
+  }
+  .hero-copy .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.1px;
+  }
+  .contact-save {
+    gap: 10px;
+  }
+}
+@media (max-width: 360px) {
+  .hero-copy .eyebrow {
+    font-size: 7.5px;
+    letter-spacing: 1px;
+  }
+  .hero-buttons > .button {
+    font-size: 10px;
+    padding-inline: 13px;
+    gap: 11px;
+  }
+  .hero-enquiry {
+    font-size: 9px;
+    gap: 4px;
+  }
+  .topbar {
+    font-size: 8px;
+  }
+  .contact-reasons button {
+    font-size: 10px;
+    padding-inline: 9px;
+  }
+}
